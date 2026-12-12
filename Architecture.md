@@ -2,6 +2,11 @@
 
 The command starts a named profile in a separate process. A SQLite registry records events as they happen. The larger files, including checkpoints and frames, remain on disk. Identifiers and file digests connect an evaluation to the right model.
 
+<picture>
+  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NavidBroumandfar/arcade-rl-studio/6a3464da9b2cd3ac2fcdcfaec0bc8d0ca775fbc1/docs/visuals/workflow-mobile.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/NavidBroumandfar/arcade-rl-studio/6a3464da9b2cd3ac2fcdcfaec0bc8d0ca775fbc1/docs/visuals/workflow.svg" alt="One recorded checkpoint connects evaluation metrics and real playback frames to the same training run.">
+</picture>
+
 | Question | Record to inspect |
 | --- | --- |
 | Which experiment was requested? | Run identifier, profile and configuration. |
